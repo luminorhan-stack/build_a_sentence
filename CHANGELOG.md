@@ -2,6 +2,14 @@
 
 本项目所有显著变更均记录于此。版本号与 `build-a-sentence-data.js` 中的 `BANK_VERSION` 对应。
 
+## [v5.3] - 2026-12-06
+
+### 变更
+- **校准版总表全量同步**（基准：`Build_a_Sentence_题库总表_20261206_校准版.xlsx`，696 题 × 14 字段复核零差异）：
+  - 同步 82 处题目内容修订（源自校准表 46 条修订日志的落地内容）：拼写修正（charaters→characters、avaliable→available、mathmatics→mathematics、mignt→might、becasue→because、ourdoor→outdoor、l→I）、答案语序修正、题干模板与干扰项重构、范答残留词清理（recommended a→recommended、appealing obstruct→appealing）
+  - 同步哈希组对齐修正 2 题（`20260623A_W_BS_Q1#3` 答案语序、`#7` 题干模板），全库 696 题拼句自洽校验通过
+  - 题库规模不变：696 题 / 130 套（本次为纯内容校准，无增删）
+
 ## [v5] - 2026-11-15
 
 ### 变更
